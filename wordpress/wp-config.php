@@ -75,14 +75,14 @@ define( 'DB_COLLATE', getenv_docker('WORDPRESS_DB_COLLATE', '') );
  *
  * @since 2.6.0
  */
-define( 'AUTH_KEY',         getenv_docker('WORDPRESS_AUTH_KEY',         '33e7a74df61862da998e0eaafdfb51b19bceb9bf') );
-define( 'SECURE_AUTH_KEY',  getenv_docker('WORDPRESS_SECURE_AUTH_KEY',  '6cb6263eaafd608da143dd6e587c928d06fa91c6') );
-define( 'LOGGED_IN_KEY',    getenv_docker('WORDPRESS_LOGGED_IN_KEY',    '8e8502aa57e27715a667b35da2543db40e747f4a') );
-define( 'NONCE_KEY',        getenv_docker('WORDPRESS_NONCE_KEY',        'efed3a66213806d9cb9e0a0b10a15834e8bb0877') );
-define( 'AUTH_SALT',        getenv_docker('WORDPRESS_AUTH_SALT',        '201d9affa6aef5eb48b15390d5eaf71e9c5028c5') );
-define( 'SECURE_AUTH_SALT', getenv_docker('WORDPRESS_SECURE_AUTH_SALT', 'b50911266077a23160e92b189846e77b0c7ccf68') );
-define( 'LOGGED_IN_SALT',   getenv_docker('WORDPRESS_LOGGED_IN_SALT',   '1f4478d8756aa592ef67ac6dec02ee7f548c24ea') );
-define( 'NONCE_SALT',       getenv_docker('WORDPRESS_NONCE_SALT',       '7e6cdc1646510a24a5dfa859a681365380e1db28') );
+define( 'AUTH_KEY',         getenv_docker('WORDPRESS_AUTH_KEY',         'ee202b882cf8d8f404b35d70511e5936615df707') );
+define( 'SECURE_AUTH_KEY',  getenv_docker('WORDPRESS_SECURE_AUTH_KEY',  '45964a4909113d23166f268f7411fd38a430639f') );
+define( 'LOGGED_IN_KEY',    getenv_docker('WORDPRESS_LOGGED_IN_KEY',    'c8e6722cf748d0b98107d7ad52cb93b61c2cc87d') );
+define( 'NONCE_KEY',        getenv_docker('WORDPRESS_NONCE_KEY',        'e7088add93aa6542c86ea682175875967032283f') );
+define( 'AUTH_SALT',        getenv_docker('WORDPRESS_AUTH_SALT',        '4aa0c2596c997d948c4432cebbd22eebc683817a') );
+define( 'SECURE_AUTH_SALT', getenv_docker('WORDPRESS_SECURE_AUTH_SALT', 'ac0a104d20bd782606fd048d064331b49ffb0a4e') );
+define( 'LOGGED_IN_SALT',   getenv_docker('WORDPRESS_LOGGED_IN_SALT',   'cc9b2611960e4561d39a7bfbdadda9f037248fd4') );
+define( 'NONCE_SALT',       getenv_docker('WORDPRESS_NONCE_SALT',       '834f488be65bb7f4592d44a3cb1f93214a4fde8d') );
 // (See also https://wordpress.stackexchange.com/a/152905/199287)
 
 /**#@-*/
