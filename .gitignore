@@ -1,0 +1,21 @@
+# Base de datos (no la subimos)
+db_data/
+
+# Archivos temporales de WordPress
+wordpress/wp-content/uploads/
+wordpress/wp-content/upgrade/
+wordpress/wp-content/backup*
+wordpress/wp-content/cache/
+wordpress/wp-content/wflogs/
+wordpress/wp-content/ai1wm-backups/
+
+# Logs
+*.log
+*.sql
+!backup-pucp.sql
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

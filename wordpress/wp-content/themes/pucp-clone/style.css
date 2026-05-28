@@ -1,0 +1,1081 @@
+/*
+Theme Name: PUCP Clone
+Theme URI: https://www.pucp.edu.pe/
+Author: PUCP Clone Dev
+Description: Tema de WordPress basado en el sitio de la Pontificia Universidad Católica del Perú.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: pucp-clone
+*/
+
+/* ============================================
+   Variables & Reset
+   ============================================ */
+:root {
+    --pucp-blue: #003366;
+    --pucp-blue-dark: #002244;
+    --pucp-blue-light: #116AAE;
+    --pucp-blue-hover: #5896C5;
+    --pucp-gold: #C4972B;
+    --pucp-gray-light: #f5f5f5;
+    --pucp-gray: #D9DFE1;
+    --pucp-text: #444;
+    --pucp-white: #fff;
+}
+
+/* ============================================
+   Typography
+   ============================================ */
+body {
+    font-family: 'Roboto', 'RobotoWeb', sans-serif;
+    color: var(--pucp-text);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ============================================
+   Skip Link (Accessibility)
+   ============================================ */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: 99999;
+    background: var(--pucp-blue);
+    color: var(--pucp-white);
+    padding: 10px 20px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    width: auto;
+    height: auto;
+    overflow: visible;
+}
+
+/* ============================================
+   Top Bar (Barra Superior)
+   ============================================ */
+.wrapper-barrasup {
+    background-color: var(--pucp-blue);
+    color: var(--pucp-white);
+    font-size: 13px;
+    position: relative;
+    z-index: 1000;
+}
+
+.barrasup {
+    padding: 5px 0;
+}
+
+.barrasup .btn-group {
+    float: left;
+}
+
+.barrasup .btn-default {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: var(--pucp-white);
+    font-size: 13px;
+    padding: 5px 12px;
+    border-radius: 3px;
+}
+
+.barrasup .btn-default:hover,
+.barrasup .btn-default:focus {
+    background: rgba(255,255,255,0.15);
+    color: var(--pucp-white);
+}
+
+.barrasup .dropdown-menu {
+    background: var(--pucp-white);
+    border: none;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    border-radius: 0;
+    min-width: 200px;
+}
+
+.barrasup .dropdown-menu li a {
+    color: var(--pucp-blue-light);
+    padding: 8px 15px;
+    font-size: 13px;
+}
+
+.barrasup .dropdown-menu li a:hover {
+    background-color: var(--pucp-blue-hover);
+    color: var(--pucp-white);
+}
+
+.menu-acce .nav-pills > li > a {
+    color: var(--pucp-white);
+    padding: 5px 10px;
+    font-size: 13px;
+    background: transparent;
+    border-radius: 0;
+}
+
+.menu-acce .nav-pills > li > a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.menu-acce .dropdown-menu {
+    background: var(--pucp-white);
+    border: none;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    border-radius: 0;
+}
+
+.menu-acce .dropdown-menu li a {
+    color: var(--pucp-blue-light);
+    padding: 8px 15px;
+    font-size: 13px;
+}
+
+.menu-acce .dropdown-menu li a:hover {
+    background-color: var(--pucp-blue-hover);
+    color: var(--pucp-white);
+}
+
+.top-mov {
+    padding: 5px 0;
+}
+
+.top-mov .dropdown-toggle {
+    color: var(--pucp-white);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* Language dropdown */
+ul.bandx {
+    float: right;
+    padding: 0 !important;
+    margin: 0;
+}
+
+ul.bandx li {
+    list-style: none;
+}
+
+ul.bandx ul.dropdown-menu li a {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+    padding: 5px;
+    margin: 5px;
+    color: var(--pucp-blue-light);
+}
+
+ul.bandx ul.dropdown-menu li a:hover {
+    background-color: var(--pucp-blue-hover);
+    color: var(--pucp-white);
+}
+
+ul.bandx li.dropdown a:before {
+    background: none !important;
+}
+
+#idio_qu {
+    display: none;
+}
+
+/* ============================================
+   Logo Section
+   ============================================ */
+.wrapper-logos-blank {
+    height: 0;
+}
+
+.wrapper-logos {
+    background: var(--pucp-white);
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    z-index: 999;
+}
+
+.logos .line-height-0 {
+    line-height: 0;
+}
+
+.logo-pucp img {
+    max-height: 55px;
+    width: auto;
+}
+
+.logos h1 {
+    margin: 0;
+    padding: 0;
+}
+
+/* Search bar */
+.busca-campos {
+    max-width: 300px;
+    margin-top: 10px;
+}
+
+.busca-campos .form-control {
+    border: 1px solid #ccc;
+    border-radius: 0;
+    height: 36px;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.busca-campos .btn-default {
+    background: var(--pucp-blue);
+    color: var(--pucp-white);
+    border: none;
+    border-radius: 0;
+    height: 36px;
+    padding: 0 15px;
+    font-size: 13px;
+}
+
+.busca-campos .btn-default:hover {
+    background: var(--pucp-blue-dark);
+}
+
+/* ============================================
+   Main Navigation
+   ============================================ */
+.wrapper-menu-prin-blank {
+    height: 0;
+}
+
+.wrapper-menu-prin {
+    background: var(--pucp-blue);
+    position: relative;
+    z-index: 998;
+}
+
+.menu-prin {
+    background: transparent;
+    border: none;
+    margin-bottom: 0;
+    min-height: auto;
+    border-radius: 0;
+}
+
+.menu-prin .navbar-nav > li > a {
+    color: var(--pucp-white);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 15px 14px;
+    text-transform: none;
+    transition: background 0.2s;
+}
+
+.menu-prin .navbar-nav > li > a:hover,
+.menu-prin .navbar-nav > li > a:focus,
+.menu-prin .navbar-nav > li.active > a {
+    background: rgba(255,255,255,0.15);
+    color: var(--pucp-white);
+}
+
+.menu-prin .navbar-toggle {
+    border-color: rgba(255,255,255,0.3);
+    margin-right: 0;
+}
+
+.menu-prin .navbar-toggle .icon-bar {
+    background-color: var(--pucp-white);
+    font-size: 0;
+    color: transparent;
+    overflow: hidden;
+    text-indent: -9999px;
+}
+
+/* Submenu styling */
+.submenu {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    background: var(--pucp-white);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    padding: 25px 0;
+    z-index: 1000;
+}
+
+.menu-prin .navbar-nav > li:hover > .submenu {
+    display: block;
+}
+
+.submenu-bloque {
+    padding: 0 15px;
+}
+
+.submenu .a-prin a {
+    color: var(--pucp-blue);
+    font-size: 16px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.submenu .a-prin a:hover {
+    color: var(--pucp-blue-light);
+    text-decoration: none;
+}
+
+.submenu .a-prin p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.submenu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.submenu ul li a {
+    color: var(--pucp-blue-light);
+    font-size: 13px;
+    padding: 4px 0;
+    display: block;
+}
+
+.submenu ul li a:hover {
+    color: var(--pucp-blue);
+    text-decoration: underline;
+}
+
+.submenu .col-sm-6.submenu-bloque {
+    border-left: 1px solid #eee;
+}
+
+.submenu .col-sm-6.submenu-bloque:first-child {
+    border-left: none;
+}
+
+/* Mobile search */
+.solo-celu {
+    display: none;
+}
+
+/* ============================================
+   Main Content / News Section
+   ============================================ */
+.main-section {
+    padding: 40px 0;
+}
+
+.main-section.first {
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.container-bootstrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.noticias {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 0;
+}
+
+.collection-list-2 {
+    display: block;
+}
+
+.collection-item {
+    min-height: 450px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+}
+
+.enlace-noticia-destacada {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    padding: 30px;
+    text-decoration: none;
+    position: relative;
+}
+
+.sombra {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 60%);
+}
+
+.sombra.light-contrast {
+    background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 50%);
+}
+
+.wrap-texto-destacado {
+    position: relative;
+    z-index: 2;
+}
+
+.etiqueta {
+    background: var(--pucp-gold);
+    color: var(--pucp-white);
+    display: inline-block;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.heading {
+    color: var(--pucp-white);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+}
+
+/* Secondary news */
+.collection-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.collection-item-2 {
+    flex: 1;
+}
+
+.enlace-noticias {
+    display: block;
+    text-decoration: none;
+    color: var(--pucp-text);
+    height: 100%;
+    overflow: hidden;
+}
+
+.enlace-noticias:hover {
+    text-decoration: none;
+    color: var(--pucp-text);
+}
+
+.enlace-noticias:hover .image-4 {
+    transform: scale(1.05);
+}
+
+.image-4 {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.image-4.noticias {
+    height: 180px;
+}
+
+.div-block {
+    padding: 15px;
+    background: var(--pucp-white);
+}
+
+.etiqueta2 {
+    color: var(--pucp-blue-light);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    letter-spacing: 0.5px;
+}
+
+.heading-2 {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--pucp-text);
+    margin: 0 0 5px;
+}
+
+.fecha {
+    font-size: 12px;
+    color: #999;
+    margin-top: 5px;
+}
+
+/* PuntoEdu button */
+.div-block-12 {
+    text-align: center;
+    padding: 20px 0;
+    background: var(--pucp-gray-light);
+}
+
+.div-block-12.var-1 {
+    background: #f0f0f0;
+}
+
+.cta {
+    display: inline-block;
+    background: var(--pucp-blue);
+    color: var(--pucp-white);
+    padding: 10px 25px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-transform: none;
+    border-radius: 0;
+}
+
+.cta:hover {
+    background: var(--pucp-blue-dark);
+    color: var(--pucp-white);
+    text-decoration: none;
+}
+
+.cta.puntoedu {
+    background: #E53935;
+}
+
+.cta.puntoedu:hover {
+    background: #C62828;
+}
+
+/* ============================================
+   Accesos Directos (Quick Links Grid)
+   ============================================ */
+.grid-3-home {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+}
+
+.enlace-destacado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 25px;
+    color: var(--pucp-white);
+    text-decoration: none;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.enlace-destacado:hover {
+    opacity: 0.9;
+    color: var(--pucp-white);
+    text-decoration: none;
+}
+
+.enlace-destacado._1 { background: #1565C0; }
+.enlace-destacado._2 { background: #0D47A1; }
+.enlace-destacado._3 { background: #003366; }
+.enlace-destacado._4 { background: #002244; }
+
+.h2-accesos-directos {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+    color: var(--pucp-white);
+}
+
+.arrow {
+    width: 20px;
+    height: 20px;
+    filter: brightness(0) invert(1);
+}
+
+/* ============================================
+   Agenda Section
+   ============================================ */
+.container-agenda {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+}
+
+.collection-list-3 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.collection-item-3 {
+    background: var(--pucp-white);
+    border: 1px solid #eee;
+    overflow: hidden;
+}
+
+.enlace-noticias.agenda {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.image-4.eventos {
+    height: 160px;
+    object-fit: cover;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+}
+
+.enlaces-externos {
+    display: block;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.enlaces-externos img,
+.image-6 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.enlaces-externos:hover img {
+    transform: scale(1.05);
+}
+
+/* ============================================
+   PUCP en Cifras
+   ============================================ */
+.seccion-cifras {
+    background: var(--pucp-blue);
+    padding: 50px 0;
+    color: var(--pucp-white);
+    text-align: center;
+}
+
+.heading-4 {
+    color: var(--pucp-white);
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.collection-list-4 {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.fondo-cifra {
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: background 0.2s;
+}
+
+.fondo-cifra:hover {
+    background: rgba(255,255,255,0.18);
+}
+
+.texto-cifra h3 {
+    color: var(--pucp-gold);
+    font-size: 36px;
+    font-weight: 700;
+    margin: 5px 0;
+    line-height: 1.2;
+}
+
+.texto-cifra p {
+    color: rgba(255,255,255,0.85);
+    font-size: 13px;
+    margin: 0 0 5px;
+    line-height: 1.4;
+}
+
+.texto-cifra em {
+    font-size: 11px;
+    color: rgba(255,255,255,0.6);
+}
+
+.seccion-cifras .cta {
+    background: transparent;
+    border: 2px solid var(--pucp-white);
+    margin-top: 10px;
+}
+
+.seccion-cifras .cta:hover {
+    background: var(--pucp-white);
+    color: var(--pucp-blue);
+}
+
+/* ============================================
+   Más Información Section
+   ============================================ */
+.more-informtaion {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: var(--pucp-text);
+}
+
+.collection-list-5 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.enlaces {
+    display: block;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    text-decoration: none;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.enlaces::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0,51,102,0.8) 0%, rgba(0,51,102,0.2) 100%);
+    transition: background 0.3s;
+}
+
+.enlaces:hover::before {
+    background: linear-gradient(to top, rgba(0,51,102,0.9) 0%, rgba(0,51,102,0.4) 100%);
+}
+
+.text-block-4 {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: var(--pucp-white);
+    font-size: 18px;
+    font-weight: 600;
+    z-index: 2;
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+.wrapper-pie {
+    background: var(--pucp-blue-dark);
+    padding: 40px 0;
+    color: var(--pucp-white);
+}
+
+.pie-bloque h3 {
+    color: var(--pucp-white);
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.pie-bloque p {
+    color: rgba(255,255,255,0.7);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.pie-bloque ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+.pie-bloque ul li a {
+    color: rgba(255,255,255,0.7);
+    font-size: 13px;
+    padding: 3px 0;
+    display: inline-block;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.pie-bloque ul li a:hover {
+    color: var(--pucp-white);
+    text-decoration: underline;
+}
+
+.pie-bloque .correo,
+.pie-bloque .libro {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.pie-bloque .correo:hover,
+.pie-bloque .libro:hover {
+    color: var(--pucp-white);
+}
+
+/* Footer credits */
+.wrapper-credi {
+    background: #001a33;
+    padding: 15px 0;
+    color: rgba(255,255,255,0.6);
+    font-size: 12px;
+}
+
+.credi {
+    line-height: 40px;
+}
+
+.seguir {
+    line-height: 40px;
+}
+
+.seguir .txt {
+    margin-right: 10px;
+    color: rgba(255,255,255,0.6);
+}
+
+.seguir a {
+    display: inline-block;
+    margin-left: 5px;
+    vertical-align: middle;
+    border-radius: 3px;
+    transition: opacity 0.2s;
+}
+
+.seguir a:hover {
+    opacity: 0.8;
+}
+
+.seguir a img {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+}
+
+.red-li { background: #0077B5; }
+.red-fb { background: #3b5998; }
+.red-yt { background: #FF0000; }
+.red-inst { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+.red-spt { background: #1DB954; }
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+@media (max-width: 1199px) {
+    .collection-list-4 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 991px) {
+    .noticias {
+        grid-template-columns: 1fr;
+    }
+
+    .container-agenda {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-list-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-3-home {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .collection-list-4 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .collection-list-5 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .seguir {
+        text-align: center !important;
+        margin-bottom: 10px;
+    }
+
+    .credi {
+        text-align: center;
+    }
+}
+
+@media (max-width: 767px) {
+    .menu-prin .navbar-nav > li > a {
+        padding: 10px 15px;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .menu-prin .navbar-collapse {
+        background: var(--pucp-blue);
+        max-height: 400px;
+        overflow-y: auto;
+    }
+
+    .solo-celu {
+        display: block;
+    }
+
+    .collection-list-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-3-home {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-list-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .collection-list-5 {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-item,
+    .enlace-noticia-destacada {
+        min-height: 300px;
+    }
+
+    .heading {
+        font-size: 20px;
+    }
+
+    .texto-cifra h3 {
+        font-size: 28px;
+    }
+
+    .pie-bloque {
+        margin-bottom: 25px;
+    }
+
+    .enlace-destacado {
+        padding: 15px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .collection-list-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .heading {
+        font-size: 18px;
+    }
+
+    .heading-4 {
+        font-size: 24px;
+    }
+}
+
+/* ============================================
+   WordPress-specific styles
+   ============================================ */
+.screen-reader-text {
+    border: 0;
+    clip-path: inset(50%);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+    word-wrap: normal !important;
+}
+
+.screen-reader-text:focus {
+    background-color: #ddd;
+    clip-path: none;
+    color: #444;
+    display: block;
+    font-size: 1em;
+    height: auto;
+    left: 5px;
+    line-height: normal;
+    padding: 15px 23px 14px;
+    text-decoration: none;
+    top: 5px;
+    width: auto;
+    z-index: 100000;
+}
+
+/* WordPress menu classes */
+.menu-item-has-children > a::after {
+    content: '';
+}
+
+/* Custom table formatting */
+@media (min-width: 100px) {
+    .formato table tr td {
+        border-top: 1px solid #D9DFE1;
+        border-bottom: 1px solid #D9DFE1;
+        border-right: 1px solid #D9DFE1;
+        font-size: 15px;
+        padding: 13px 12px;
+        line-height: 1.3;
+        vertical-align: top;
+        background: #fff;
+    }
+
+    .formato h4 {
+        font-size: 14px;
+        color: #444;
+        font-weight: 500;
+    }
+
+    .formato p {
+        line-height: 1.6;
+        margin-bottom: 26px;
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 768px) {
+    .formato h4 {
+        font-size: 21px;
+        color: #444;
+        font-weight: 500;
+    }
+
+    .formato p {
+        line-height: 1.6;
+        margin-bottom: 26px;
+        font-size: 15px;
+    }
+}
+
+/* Margin utilities */
+.mt-4 {
+    margin-top: -5px;
+}
+
+footer h3 {
+    font-family: 'Roboto', sans-serif;
+}
