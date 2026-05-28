@@ -49,6 +49,26 @@ function pucp_enqueue_assets() {
 }
 add_action('wp_enqueue_scripts', 'pucp_enqueue_assets');
 
+function pucp_get_post_image_url($post_id = null, $size = 'medium_large') {
+    $post_id = $post_id ?: get_the_ID();
+    $meta_image = get_post_meta($post_id, '_pucp_image_url', true);
+
+    if ($meta_image) {
+        if (preg_match('/^https?:\/\//', $meta_image)) {
+            return $meta_image;
+        }
+
+        return trailingslashit(get_stylesheet_directory_uri()) . ltrim($meta_image, '/');
+    }
+
+    $thumbnail = get_the_post_thumbnail_url($post_id, $size);
+    if ($thumbnail) {
+        return $thumbnail;
+    }
+
+    return 'https://s3.amazonaws.com/files.pucp.edu.pe/homepucp/uploads/2026/05/25131950/firma-enciclica-home.jpg';
+}
+
 // === Customizer: PUCP en Cifras ===
 function pucp_customize_register($wp_customize) {
     $wp_customize->add_section('pucp_cifras', array(

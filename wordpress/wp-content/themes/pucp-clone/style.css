@@ -998,6 +998,54 @@ ul.bandx li.dropdown a:before {
 /* ============================================
    WordPress-specific styles
    ============================================ */
+.pucp-single-entry,
+.pucp-archive-grid {
+    margin-top: 24px;
+}
+
+.pucp-single-entry {
+    max-width: 920px;
+}
+
+.pucp-single-entry .heading {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.pucp-single-content {
+    font-size: 18px;
+    line-height: 1.75;
+    color: #2f3d4a;
+    margin-top: 28px;
+}
+
+.pucp-single-content p {
+    margin-bottom: 18px;
+}
+
+.pucp-single-image img {
+    width: 100%;
+    height: auto;
+    margin: 24px 0;
+}
+
+.pucp-single-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.pucp-archive-description {
+    max-width: 760px;
+    margin-bottom: 24px;
+    color: #53616f;
+}
+
+.pucp-archive-grid .collection-item-2 {
+    width: auto;
+}
+
 .screen-reader-text {
     border: 0;
     clip-path: inset(50%);

@@ -11,7 +11,7 @@
                         while ($featured->have_posts()) : $featured->the_post();
                     ?>
                     <div role="listitem" class="collection-item w-dyn-item"
-                        style='background-image:url("<?php echo get_the_post_thumbnail_url(get_the_ID(), 'full') ?: 'https://s3.amazonaws.com/files.pucp.edu.pe/homepucp/uploads/2026/05/25100447/web-1920x1080-Interfacultades-2026-grafica-home.jpg'; ?>")'> 
+                        style='background-image:url("<?php echo esc_url(pucp_get_post_image_url(get_the_ID(), 'full')); ?>")'> 
                         <a aria-label="<?php the_title(); ?>" href="<?php the_permalink(); ?>" class="enlace-noticia-destacada w-inline-block">
                             <div class="sombra light-contrast"></div>
                             <div class="wrap-texto-destacado">
@@ -48,9 +48,7 @@
                     ?>
                     <div role="listitem" class="collection-item-2 w-dyn-item">
                         <a aria-label="<?php the_title(); ?>" href="<?php the_permalink(); ?>" class="enlace-noticias w-inline-block">
-                            <?php if (has_post_thumbnail()) : ?>
-                            <img alt="<?php the_title(); ?>" loading="lazy" src="<?php echo get_the_post_thumbnail_url(get_the_ID(), 'medium_large'); ?>" class="image-4 noticias">
-                            <?php endif; ?>
+                            <img alt="<?php the_title_attribute(); ?>" loading="lazy" src="<?php echo esc_url(pucp_get_post_image_url(get_the_ID(), 'medium_large')); ?>" class="image-4 noticias">
                             <div class="div-block">
                                 <div class="etiqueta2"><?php
                                     $cats = get_the_category();
@@ -136,9 +134,7 @@
                             ?>
                             <div role="listitem" class="collection-item-3 w-dyn-item">
                                 <a aria-label="<?php the_title(); ?>" href="<?php the_permalink(); ?>" class="enlace-noticias agenda w-inline-block">
-                                    <?php if (has_post_thumbnail()) : ?>
-                                    <img loading="lazy" src="<?php echo get_the_post_thumbnail_url(get_the_ID(), 'medium'); ?>" alt="<?php the_title(); ?>" class="image-4 eventos">
-                                    <?php endif; ?>
+                                    <img loading="lazy" src="<?php echo esc_url(pucp_get_post_image_url(get_the_ID(), 'medium')); ?>" alt="<?php the_title_attribute(); ?>" class="image-4 eventos">
                                     <div class="div-block">
                                         <div class="etiqueta2"><?php
                                             $cats = get_the_category();
