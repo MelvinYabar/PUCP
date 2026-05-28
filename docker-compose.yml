@@ -27,6 +27,7 @@ services:
       MYSQL_ROOT_PASSWORD: rootpassword
     volumes:
       - db_data:/var/lib/mysql
+      - ./backup-pucp.sql:/docker-entrypoint-initdb.d/backup-pucp.sql:ro
     restart: always
 
 volumes:

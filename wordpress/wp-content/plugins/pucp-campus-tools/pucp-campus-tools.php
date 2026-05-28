@@ -58,14 +58,3 @@ function pucp_tools_assets() {
     wp_add_inline_style('pucp-campus-tools', '.pucp-tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:24px 0}.pucp-tools-grid article{background:#f4f7fb;border-left:5px solid #c79a2b;padding:18px}.pucp-tools-grid strong{display:block;color:#003c71;margin-bottom:8px}.pucp-tools-grid span{color:#334}');
 }
 add_action('wp_enqueue_scripts', 'pucp_tools_assets');
-
-function pucp_tools_activate() {
-    pucp_tools_register_service_type();
-    flush_rewrite_rules();
-}
-register_activation_hook(__FILE__, 'pucp_tools_activate');
-
-function pucp_tools_deactivate() {
-    flush_rewrite_rules();
-}
-register_deactivation_hook(__FILE__, 'pucp_tools_deactivate');

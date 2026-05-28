@@ -1,4 +1,4 @@
-# Base de datos local de Docker
+# Base de datos (no la subimos)
 db_data/
 
 # Archivos temporales de WordPress
@@ -9,7 +9,7 @@ wordpress/wp-content/cache/
 wordpress/wp-content/wflogs/
 wordpress/wp-content/ai1wm-backups/
 
-# Logs y dumps, excepto el backup de entrega
+# Logs
 *.log
 *.sql
 !backup-pucp.sql
